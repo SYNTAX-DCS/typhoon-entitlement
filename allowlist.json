@@ -1,0 +1,36 @@
+{
+  "object": "syn-typhoon-allowlist",
+  "alg": "ed25519",
+  "format_version": 1,
+  "issued_at": 1796240209,
+  "min_build": 0,
+  "note": "Signed kill-switch. The binary payload is authoritative; this echo is for humans.",
+  "entries": [
+    {
+      "key_id": "176d481cd783d11571a26b42d83a6846",
+      "status": "active"
+    },
+    {
+      "key_id": "49c9bfad7fd4e21010523fd82db4b201",
+      "status": "active"
+    },
+    {
+      "key_id": "4ad127adcf6fc27e22bc3b4b7609170f",
+      "status": "active"
+    },
+    {
+      "key_id": "6fab98fb6b9643789ef797304070f8d8",
+      "status": "active"
+    },
+    {
+      "key_id": "a649de1ae5d8a8737d2c970df7aeac23",
+      "status": "active"
+    },
+    {
+      "key_id": "cd0a7b9e005638d1b53d14cb76026b8b",
+      "status": "active"
+    }
+  ],
+  "payload_b64": "AQAAAAAAUXMQawAAAACoaOm6LFQYy6P33yuQRkSdBgAXbUgc14PRFXGia0LYOmhGAUnJv61/1OIQEFI/2C20sgEBStEnrc9vwn4ivDtLdgkXDwFvq5j7a5ZDeJ73lzBAcPjYAaZJ3hrl2KhzfSyXDfeurCMBzQp7ngBWONG1PRTLdgJriwE=",
+  "sig_b64": "+k/f2VLmbkHtTj9JawInOA/nP6YnUhMwl+45irbi53uqJ2qOxCvXVNFizRmr9Lp0rY6mf9ndpbBxgkuve0AMBw=="
+}
