@@ -2,7 +2,7 @@
   "object": "syn-typhoon-allowlist",
   "alg": "ed25519",
   "format_version": 1,
-  "issued_at": 1797430681,
+  "issued_at": 1797437805,
   "min_build": 0,
   "note": "Signed kill-switch. The binary payload is authoritative; this echo is for humans.",
   "entries": [
@@ -51,10 +51,14 @@
       "status": "active"
     },
     {
+      "key_id": "f560e1cb6cc90211fa1bfb5a6736210e",
+      "status": "active"
+    },
+    {
       "key_id": "f93aa9457bc7f1784615d4b7cb0761ae",
       "status": "active"
     }
   ],
-  "payload_b64": "AQAAAAAAmZ0iawAAAAAh8BoWkfPBXkjzHVWIz+bNDAAXbUgc14PRFXGia0LYOmhGASdgd1aefAPHsVkAZDhAIDMBScm/rX/U4hAQUj/YLbSyAQFK0Setz2/CfiK8O0t2CRcPAW+rmPtrlkN4nveXMEBw+NgBoQR1dZ0ur/iaq2ug4db30AGhCBydMjEwnqUEuXxkod/QAaZJ3hrl2KhzfSyXDfeurCMBqaDdKKuQdydCZIx08OhGlQG5HVaamX26R1VRPJT4WZzmAc0Ke54AVjjRtT0Uy3YCa4sB+TqpRXvH8XhGFdS3ywdhrgE=",
-  "sig_b64": "UI4e+t6+IuSZ0V55JDPJVJoF/kZVRp/oejVFfI1sSf+ItfKsQaViSSKeGdOjkczfqsc9YZVYletmOsA6EUT6Ag=="
+  "payload_b64": "AQAAAAAAbbkiawAAAAAbQQbaME2sgtMSOl5jbtNZDQAXbUgc14PRFXGia0LYOmhGASdgd1aefAPHsVkAZDhAIDMBScm/rX/U4hAQUj/YLbSyAQFK0Setz2/CfiK8O0t2CRcPAW+rmPtrlkN4nveXMEBw+NgBoQR1dZ0ur/iaq2ug4db30AGhCBydMjEwnqUEuXxkod/QAaZJ3hrl2KhzfSyXDfeurCMBqaDdKKuQdydCZIx08OhGlQG5HVaamX26R1VRPJT4WZzmAc0Ke54AVjjRtT0Uy3YCa4sB9WDhy2zJAhH6G/taZzYhDgH5OqlFe8fxeEYV1LfLB2GuAQ==",
+  "sig_b64": "znpVURqTMDOeG1NyOWTfcIIdgdg3Q/y3eiFZTlD3BSyq33TAOa0QvHrRd/LyQxT0Pp1OYMIG6Utv98qeKoCvDw=="
 }
