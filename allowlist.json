@@ -1,0 +1,68 @@
+{
+  "object": "syn-typhoon-allowlist",
+  "alg": "ed25519",
+  "format_version": 1,
+  "issued_at": 1797700610,
+  "min_build": 0,
+  "note": "Signed kill-switch. The binary payload is authoritative; this echo is for humans.",
+  "entries": [
+    {
+      "key_id": "176d481cd783d11571a26b42d83a6846",
+      "status": "active"
+    },
+    {
+      "key_id": "276077569e7c03c7b159006438402033",
+      "status": "active"
+    },
+    {
+      "key_id": "3aca0b34dedc95c4e2f37e8d4e13a718",
+      "status": "active"
+    },
+    {
+      "key_id": "49c9bfad7fd4e21010523fd82db4b201",
+      "status": "active"
+    },
+    {
+      "key_id": "4ad127adcf6fc27e22bc3b4b7609170f",
+      "status": "active"
+    },
+    {
+      "key_id": "6fab98fb6b9643789ef797304070f8d8",
+      "status": "active"
+    },
+    {
+      "key_id": "a10475759d2eaff89aab6ba0e1d6f7d0",
+      "status": "active"
+    },
+    {
+      "key_id": "a1081c9d3231309ea504b97c64a1dfd0",
+      "status": "active"
+    },
+    {
+      "key_id": "a649de1ae5d8a8737d2c970df7aeac23",
+      "status": "active"
+    },
+    {
+      "key_id": "a9a0dd28ab90772742648c74f0e84695",
+      "status": "active"
+    },
+    {
+      "key_id": "b91d569a997dba4755513c94f8599ce6",
+      "status": "active"
+    },
+    {
+      "key_id": "cd0a7b9e005638d1b53d14cb76026b8b",
+      "status": "active"
+    },
+    {
+      "key_id": "f560e1cb6cc90211fa1bfb5a6736210e",
+      "status": "active"
+    },
+    {
+      "key_id": "f93aa9457bc7f1784615d4b7cb0761ae",
+      "status": "active"
+    }
+  ],
+  "payload_b64": "AQAAAAAAArwmawAAAAC/6WvYcR5AR+VftinLL2QXDgAXbUgc14PRFXGia0LYOmhGASdgd1aefAPHsVkAZDhAIDMBOsoLNN7clcTi836NThOnGAFJyb+tf9TiEBBSP9gttLIBAUrRJ63Pb8J+Irw7S3YJFw8Bb6uY+2uWQ3ie95cwQHD42AGhBHV1nS6v+Jqra6Dh1vfQAaEIHJ0yMTCepQS5fGSh39ABpkneGuXYqHN9LJcN966sIwGpoN0oq5B3J0JkjHTw6EaVAbkdVpqZfbpHVVE8lPhZnOYBzQp7ngBWONG1PRTLdgJriwH1YOHLbMkCEfob+1pnNiEOAfk6qUV7x/F4RhXUt8sHYa4B",
+  "sig_b64": "i+yYRGDwiLEjdfpuUhcgQTxM5+6jpT3wwrL7ozhQkoaGtcDvKZ1aJRMRxv2g2tdYed64lzTlUtCJzKV0NwcECQ=="
+}
